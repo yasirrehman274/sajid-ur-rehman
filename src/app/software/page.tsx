@@ -1,5 +1,9 @@
 import type { Metadata } from "next";
 
+<<<<<<< HEAD
+=======
+import CtaBand from "@/components/CtaBand";
+>>>>>>> 0f3d6ee (first commit)
 import PageHeader from "@/components/PageHeader";
 import Reveal from "@/components/Reveal";
 import SoftwareCard from "@/components/SoftwareCard";
@@ -90,6 +94,11 @@ export default function SoftwarePage() {
           </div>
         </div>
       </section>
+<<<<<<< HEAD
+=======
+
+      <CtaBand />
+>>>>>>> 0f3d6ee (first commit)
     </>
   );
 }

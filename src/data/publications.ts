@@ -438,11 +438,16 @@ export const bookChapters: BookChapter[] = [
   },
 ];
 
+<<<<<<< HEAD
 /** Distinct journal-article years, newest first. */
+=======
+/** Distinct publication years, newest first — used for the year filter. */
+>>>>>>> 0f3d6ee (first commit)
 export const publicationYears: number[] = Array.from(
   new Set(publications.map((publication) => publication.year)),
 ).sort((a, b) => b - a);
 
+<<<<<<< HEAD
 /**
  * Every year represented by either a journal article or a book chapter,
  * newest first. This is the option list for the year filter, so a year is only
@@ -452,5 +457,7 @@ export const publicationFilterYears: number[] = Array.from(
   new Set([...publicationYears, ...bookChapters.map((chapter) => chapter.year)]),
 ).sort((a, b) => b - a);
 
+=======
+>>>>>>> 0f3d6ee (first commit)
 /** Total number of distinct journal articles listed in the CV. */
 export const publicationCount = publications.length;

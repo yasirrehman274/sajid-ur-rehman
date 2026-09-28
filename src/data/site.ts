@@ -34,6 +34,10 @@ export const mainNav: NavItem[] = [
   { label: "Publications", href: "/publications" },
   { label: "Software & Tools", href: "/software" },
   { label: "About", href: "/about" },
+<<<<<<< HEAD
+=======
+  { label: "News", href: "/news" },
+>>>>>>> 0f3d6ee (first commit)
   { label: "Contact", href: "/contact" },
   { label: "CV", href: "/cv" },
 ];

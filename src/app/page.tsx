@@ -1,19 +1,4 @@
-import AwardCard from "@/components/AwardCard";
-import ButtonLink from "@/components/ButtonLink";
-import Hero from "@/components/Hero";
-import PublicationCard from "@/components/PublicationCard";
-import ResearchCard from "@/components/ResearchCard";
-import Reveal from "@/components/Reveal";
-import SectionHeading from "@/components/SectionHeading";
-import SkillCard from "@/components/SkillCard";
-import { AcademicJourney } from "@/components/Timeline";
-import { featuredAwards } from "@/data/awards";
-import { publications, publicationCount } from "@/data/publications";
-import { researchAreas, researchStatement } from "@/data/research";
-import { education, skillGroups } from "@/data/skills";
-
-/** The most recent articles, taken from the CV-derived publication list. */
-const selectedPublications = publications.slice(0, 4);
+import Image from "next/image";
 
 export default function Home() {
   return (
@@ -166,64 +151,32 @@ export default function Home() {
             ))}
           </ul>
         </div>
-      </section>
-
-      {/* 5 — Awards & recognition */}
-      <section className="section-y bg-white" aria-labelledby="awards">
-        <div className="container-page">
-          <Reveal>
-            <SectionHeading
-              as="h2"
-              id="awards"
-              eyebrow="Recognition"
-              title="Awards & grants"
-              description="Scholarships, university awards and competitive research funding."
-              action={
-                <ButtonLink href="/about#awards" variant="secondary">
-                  Full record
-                </ButtonLink>
-              }
+        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
+          <a
+            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
+            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <Image
+              className="dark:invert h-[14px] w-4"
+              src="/vercel.svg"
+              alt="Vercel logomark"
+              width={16}
+              height={14}
             />
-          </Reveal>
-
-          <ul className="mt-12 grid gap-5 sm:grid-cols-2 lg:mt-14 lg:gap-6">
-            {featuredAwards.map((award, index) => (
-              <Reveal as="li" key={award.id} delay={index * 70}>
-                <AwardCard award={award} />
-              </Reveal>
-            ))}
-          </ul>
+            Deploy Now
+          </a>
+          <a
+            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
+            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Documentation
+          </a>
         </div>
-      </section>
-
-      {/* 6 — Academic journey */}
-      <section className="section-y border-t border-border-base bg-surface" aria-labelledby="journey">
-        <div className="container-page">
-          <div className="grid gap-10 lg:grid-cols-12 lg:gap-16">
-            <Reveal className="lg:col-span-4">
-              <p className="eyebrow">Academic Journey</p>
-              <h2
-                id="journey"
-                className="section-title mt-3 text-balance text-foreground"
-              >
-                From computational physics to materials science
-              </h2>
-              <p className="lede mt-4 text-pretty">
-                A computational physics degree led into a computer science MS, an M.Phil in
-                physics, a PhD at the Institute of Semiconductor, UCAS — and now a
-                postdoctoral fellowship at Minzu University of China.
-              </p>
-              <ButtonLink href="/about" variant="secondary" className="mt-7">
-                About &amp; career
-              </ButtonLink>
-            </Reveal>
-
-            <Reveal className="lg:col-span-8" delay={100}>
-              <AcademicJourney items={education} />
-            </Reveal>
-          </div>
-        </div>
-</section>
-    </>
+      </main>
+    </div>
   );
 }
