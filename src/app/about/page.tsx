@@ -2,10 +2,6 @@ import type { Metadata } from "next";
 
 import AwardCard from "@/components/AwardCard";
 import ButtonLink from "@/components/ButtonLink";
-<<<<<<< HEAD
-=======
-import CtaBand from "@/components/CtaBand";
->>>>>>> 0f3d6ee (first commit)
 import PageHeader from "@/components/PageHeader";
 import ProfileCard from "@/components/ProfileCard";
 import Reveal from "@/components/Reveal";
@@ -156,11 +152,7 @@ export default function AboutPage() {
 
           <ul className="mt-12 grid gap-5 sm:grid-cols-2 lg:mt-14 lg:gap-6">
             {awards.map((award, index) => (
-<<<<<<< HEAD
               <Reveal as="li" key={award.id} delay={index * 60}>
-=======
-              <Reveal as="li" key={award.title} delay={index * 60}>
->>>>>>> 0f3d6ee (first commit)
                 <AwardCard award={award} />
               </Reveal>
             ))}
@@ -243,11 +235,6 @@ export default function AboutPage() {
           </Reveal>
         </div>
       </section>
-<<<<<<< HEAD
-=======
-
-      <CtaBand />
->>>>>>> 0f3d6ee (first commit)
     </>
   );
 }
