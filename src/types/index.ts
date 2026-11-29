@@ -77,7 +77,6 @@ export interface SkillGroup {
   skills: Skill[];
 }
 
-<<<<<<< HEAD
 /**
  * An award, scholarship or grant from the CV.
  *
@@ -86,10 +85,6 @@ export interface SkillGroup {
  */
 export interface Award {
   id: string;
-=======
-/** An award, scholarship or grant from the CV. */
-export interface Award {
->>>>>>> 0f3d6ee (first commit)
   title: string;
   issuer: string;
   year?: string;
@@ -122,8 +117,6 @@ export interface Language {
   proficiency: string;
 }
 
-<<<<<<< HEAD
-=======
 /** A news / research update entry. */
 export interface NewsItem {
   id: string;
@@ -136,7 +129,6 @@ export interface NewsItem {
 
 export type NewsCategory = "Publication" | "Award" | "Grant" | "Announcement";
 
->>>>>>> 0f3d6ee (first commit)
 /** A navigation entry. */
 export interface NavItem {
   label: string;
