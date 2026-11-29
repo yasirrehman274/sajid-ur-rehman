@@ -1,9 +1,5 @@
 import type { Metadata } from "next";
 
-<<<<<<< HEAD
-=======
-import CtaBand from "@/components/CtaBand";
->>>>>>> 0f3d6ee (first commit)
 import PageHeader from "@/components/PageHeader";
 import ResearchCard from "@/components/ResearchCard";
 import Reveal from "@/components/Reveal";
@@ -76,11 +72,6 @@ export default function ResearchPage() {
           </div>
         </div>
       </section>
-<<<<<<< HEAD
-=======
-
-      <CtaBand />
->>>>>>> 0f3d6ee (first commit)
     </>
   );
 }
